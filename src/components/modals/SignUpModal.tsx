@@ -117,7 +117,7 @@ export default function SignUpModal({ open, onOpenChange, onSwitchToLogin }: Sig
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-2xl max-h-[90vh] overflow-y-auto">
+      <DialogContent className="sm:max-w-2xl max-h-[90vh] overflow-y-auto no-scrollbar">
         <DialogHeader>
           <DialogTitle className="text-3xl font-display font-bold text-foreground text-center">
             Create New Account

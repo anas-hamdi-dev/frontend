@@ -3,11 +3,19 @@ import PageLayout from "@/components/PageLayout";
 import Footer from "@/components/Footer";
 import { Users, Target, Heart, Globe } from "lucide-react";
 import BackButton from "@/components/BackButton";
+import { Helmet } from "react-helmet";
 
 const About = () => {
   return (
-    <div className="min-h-screen bg-background">
-      <PageLayout>
+    <>
+      <Helmet>
+        <title>About - el mall - Discover All Tunisian Brands</title>
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo3.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo3.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo3.png" />
+      </Helmet>
+      <div className="min-h-screen bg-background">
+        <PageLayout>
         <main className="pb-16">
           <div className="container mx-auto px-4">
             
@@ -90,6 +98,7 @@ const About = () => {
         <Footer />
       </PageLayout>
     </div>
+    </>
   );
 };
 

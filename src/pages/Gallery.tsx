@@ -89,6 +89,9 @@ const Gallery = () => {
       <Helmet>
         <title>Gallery - el mall | Fashion Collection</title>
         <meta name="description" content="Browse our gallery of fashion items from various Tunisian brands. Discover unique clothing and accessories." />
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo2.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo2.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo2.png" />
       </Helmet>
       
       <PageLayout>

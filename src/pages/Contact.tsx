@@ -8,8 +8,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "@/hooks/use-toast";
 import { contactMessagesApi } from "@/lib/api";
 import BackButton from "@/components/BackButton";
+import { Helmet } from "react-helmet";
+import useMobileInputFocus from "@/hooks/useMobileInputFocus";
 
 const Contact = () => {
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -47,8 +50,15 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <PageLayout>
+    <>
+      <Helmet>
+        <title>Contact - el mall - Discover All Tunisian Brands</title>
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo2.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo2.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo2.png" />
+      </Helmet>
+      <div className="min-h-screen bg-background">
+        <PageLayout>
         <main className="pb-16">
           <div className="container mx-auto px-4">
             {/* Header */}
@@ -173,6 +183,7 @@ const Contact = () => {
         <Footer />
       </PageLayout>
     </div>
+    </>
   );
 };
 

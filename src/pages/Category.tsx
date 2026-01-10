@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import { Helmet } from "react-helmet";
 import PageLayout from "@/components/PageLayout";
 import Footer from "@/components/Footer";
 import BrandCard from "@/components/BrandCard";
@@ -19,6 +20,13 @@ const Category = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>{category?.name || decodedName} - el mall</title>
+        <meta name="description" content={category?.description || `Explore the best ${decodedName} brands in Tunisia.`} />
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo2.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo2.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo2.png" />
+      </Helmet>
       <PageLayout>
       <main className="pb-16">
         <div className="container mx-auto px-4">
